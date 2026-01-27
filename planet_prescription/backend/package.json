@@ -1,0 +1,18 @@
+{
+  "name": "planet-prescription-backend",
+  "version": "1.0.0",
+  "description": "Backend services for the Planet Prescription Route-Club algorithm",
+  "main": "routeClub.js",
+  "type": "module",
+  "scripts": {
+    "start": "node routeClub.js",
+    "dev": "node --watch routeClub.js"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^7.7.0",
+    "@googlemaps/google-maps-services-js": "^3.4.1",
+    "dotenv": "^16.4.5",
+    "uuid": "^9.0.1"
+  }
+}
+

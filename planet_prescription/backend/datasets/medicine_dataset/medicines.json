@@ -1,0 +1,95 @@
+{
+  "Painkillers_OTC": [
+    { "name": "Paracetamol", "risk": "Medium", "disposal_method": "Cement Kiln Co-Processing", "post_disposal_use": "Used as alternative fuel and raw material in cement" },
+    { "name": "Ibuprofen", "risk": "Medium", "disposal_method": "High Temperature Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Aspirin", "risk": "Medium", "disposal_method": "Pyrolysis", "post_disposal_use": "Syngas and oil generation" },
+    { "name": "Diclofenac", "risk": "High", "disposal_method": "High Temperature Incineration", "post_disposal_use": "Complete chemical destruction" },
+    { "name": "Naproxen", "risk": "Medium", "disposal_method": "Incineration", "post_disposal_use": "Energy recovery" }
+  ],
+
+  "Antibiotics": [
+    { "name": "Amoxicillin", "risk": "High", "disposal_method": "High Temperature Incineration", "post_disposal_use": "Prevents antimicrobial resistance" },
+    { "name": "Azithromycin", "risk": "High", "disposal_method": "Plasma Gasification", "post_disposal_use": "Converted into syngas and inert slag" },
+    { "name": "Ciprofloxacin", "risk": "High", "disposal_method": "Cement Kiln Co-Processing", "post_disposal_use": "Destroyed at high heat, ash used in cement" },
+    { "name": "Doxycycline", "risk": "High", "disposal_method": "Plasma Gasification", "post_disposal_use": "Converted into inert slag and gas" },
+    { "name": "Metronidazole", "risk": "High", "disposal_method": "High Temperature Incineration", "post_disposal_use": "Complete chemical destruction" },
+    { "name": "Cefixime", "risk": "High", "disposal_method": "High Temperature Incineration", "post_disposal_use": "Chemical breakdown" },
+    { "name": "Levofloxacin", "risk": "High", "disposal_method": "Cement Kiln Co-Processing", "post_disposal_use": "Used as fuel in cement kiln" }
+  ],
+
+  "Cold_Allergy": [
+    { "name": "Cetirizine", "risk": "Medium", "disposal_method": "Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Levocetirizine", "risk": "Medium", "disposal_method": "Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Loratadine", "risk": "Medium", "disposal_method": "Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Chlorpheniramine", "risk": "Medium", "disposal_method": "Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Montelukast", "risk": "Medium", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" }
+  ],
+
+  "Gastric_Digestion": [
+    { "name": "Pantoprazole", "risk": "Medium", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Omeprazole", "risk": "Medium", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Rabeprazole", "risk": "Medium", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Domperidone", "risk": "Medium", "disposal_method": "Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Ondansetron", "risk": "Medium", "disposal_method": "Incineration", "post_disposal_use": "Energy recovery" }
+  ],
+
+  "Diabetes": [
+    { "name": "Metformin", "risk": "Medium", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Glimepiride", "risk": "Medium", "disposal_method": "Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Glibenclamide", "risk": "Medium", "disposal_method": "Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Sitagliptin", "risk": "Medium", "disposal_method": "Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Insulin", "risk": "High", "disposal_method": "Thermal Destruction", "post_disposal_use": "Endocrine activity eliminated" }
+  ],
+
+  "BP_Heart": [
+    { "name": "Amlodipine", "risk": "Medium", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Losartan", "risk": "Medium", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Telmisartan", "risk": "Medium", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Metoprolol", "risk": "Medium", "disposal_method": "Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Clopidogrel", "risk": "Medium", "disposal_method": "High Temperature Incineration", "post_disposal_use": "Energy recovery" }
+  ],
+
+  "Cholesterol": [
+    { "name": "Atorvastatin", "risk": "Medium", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Rosuvastatin", "risk": "Medium", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Simvastatin", "risk": "Medium", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" }
+  ],
+
+  "Vitamins_Supplements": [
+    { "name": "Vitamin C", "risk": "Low", "disposal_method": "Controlled Fermentation", "post_disposal_use": "Micronutrient recovery for soil research" },
+    { "name": "Vitamin D3", "risk": "Low", "disposal_method": "Biodegradation", "post_disposal_use": "Controlled compost use" },
+    { "name": "Vitamin B Complex", "risk": "Low", "disposal_method": "Controlled Fermentation", "post_disposal_use": "Soil micronutrient recovery" },
+    { "name": "Calcium Tablets", "risk": "Low", "disposal_method": "Neutralization", "post_disposal_use": "Soil conditioning research" },
+    { "name": "Zinc Tablets", "risk": "Low", "disposal_method": "Mineral Extraction", "post_disposal_use": "Soil micronutrient enhancement" },
+    { "name": "Iron Tablets", "risk": "Low", "disposal_method": "Neutralization and Recycling", "post_disposal_use": "Laboratory mineral recovery" }
+  ],
+
+  "Steroids_Hormonal": [
+    { "name": "Prednisolone", "risk": "High", "disposal_method": "Chemical Neutralization", "post_disposal_use": "Broken into non-active compounds" },
+    { "name": "Hydrocortisone", "risk": "High", "disposal_method": "High Temperature Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Dexamethasone", "risk": "High", "disposal_method": "Thermal Destruction", "post_disposal_use": "Endocrine activity eliminated" },
+    { "name": "Levothyroxine", "risk": "High", "disposal_method": "Thermal Destruction", "post_disposal_use": "Endocrine effect neutralized" }
+  ],
+  
+   "Cancer_Oncology": [
+    { "name": "Cyclophosphamide", "risk": "High", "disposal_method": "High Temperature Incineration", "post_disposal_use": "Complete chemical destruction to avoid mutagenic residues" },
+    { "name": "Methotrexate", "risk": "High", "disposal_method": "Chemical Neutralization", "post_disposal_use": "Broken into non-toxic compounds" },
+    { "name": "Doxorubicin", "risk": "High", "disposal_method": "Plasma Gasification", "post_disposal_use": "Converted into inert slag and syngas" },
+    { "name": "Tamoxifen", "risk": "High", "disposal_method": "Thermal Destruction", "post_disposal_use": "Endocrine activity eliminated" }
+  ],
+
+  "Neurology_Psychiatry": [
+    { "name": "Diazepam", "risk": "High", "disposal_method": "High Temperature Incineration", "post_disposal_use": "Energy recovery with complete destruction" },
+    { "name": "Fluoxetine", "risk": "Medium", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Haloperidol", "risk": "High", "disposal_method": "Chemical Neutralization", "post_disposal_use": "Broken into inactive compounds" },
+    { "name": "Lithium Carbonate", "risk": "Medium", "disposal_method": "Neutralization and Recycling", "post_disposal_use": "Mineral recovery for industrial use" }
+  ],
+
+  "Antifungal_Antiviral": [
+    { "name": "Fluconazole", "risk": "High", "disposal_method": "High Temperature Incineration", "post_disposal_use": "Complete chemical destruction" },
+    { "name": "Itraconazole", "risk": "High", "disposal_method": "Plasma Gasification", "post_disposal_use": "Converted into syngas and inert slag" },
+    { "name": "Acyclovir", "risk": "High", "disposal_method": "Controlled Incineration", "post_disposal_use": "Energy recovery" },
+    { "name": "Oseltamivir", "risk": "High", "disposal_method": "High Temperature Incineration", "post_disposal_use": "Chemical breakdown to prevent antiviral resistance" }
+  ]
+
+}
